@@ -27,54 +27,34 @@
   <div id="cur-o"></div>
   <div id="cur-i"></div>
 
-  <!-- Back to top button — appears after scrolling down -->
+  <!-- Back to top button -->
   <button id="back-top" title="Back to top">
     <i class="fa-solid fa-chevron-up"></i>
   </button>
 
 
-  <!-- ============================================
-       TOP NAVIGATION
-  ============================================ -->
+  <!-- ============ TOP NAVIGATION ============ -->
   <nav id="top-nav">
 
     <a href="#home" class="logo-a" id="logo-link">
       <div class="logo-box">
-
-        <!--
-          Marching ants SVG border — dashes travel around the square.
-          rx/ry="9" matches the 10px border-radius of .logo-box.
-        -->
-        <svg class="logo-svg"
-             viewBox="0 0 44 44"
-             xmlns="http://www.w3.org/2000/svg">
-          <rect
-            x="1" y="1"
-            width="42" height="42"
-            rx="9" ry="9"
-            fill="none"
-            stroke="#00C8FF"
-            stroke-width="2"
-            stroke-dasharray="6 4"
-            style="animation: march 1.8s linear infinite;
-                   filter: drop-shadow(0 0 3px #00C8FF);"
-          />
+        <!-- Marching ants SVG border -->
+        <svg class="logo-svg" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="42" height="42" rx="9" ry="9"
+                fill="none" stroke="#00C8FF" stroke-width="2" stroke-dasharray="6 4"
+                style="animation: march 1.8s linear infinite; filter: drop-shadow(0 0 3px #00C8FF);"/>
         </svg>
-
-        <!-- Logo text — sits above the SVG -->
         <span class="logo-inner">
-            <img src="logo.png"
-                 style="width:28px;height:28px;object-fit:contain;">
+          <img src="logo.png" style="width:28px;height:28px;object-fit:contain;">
         </span>
-
       </div>
     </a>
 
     <ul class="tnav">
-      <li><a href="#home"    class="active">Home</a></li>
-      <li><a href="#about"              >About</a></li>
-      <li><a href="#work"               >Work</a></li>
-      <li><a href="#contact"            >Contact</a></li>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
 
     <button class="tog" id="togBtn" aria-label="Toggle theme">
@@ -84,9 +64,7 @@
   </nav>
 
 
-  <!-- ============================================
-       HOME / HERO
-  ============================================ -->
+  <!-- ============ HOME / HERO ============ -->
   <section id="home">
     <div class="blob b1"></div>
     <div class="blob b2"></div>
@@ -101,77 +79,50 @@
         Available for Freelance &amp; Projects
       </div>
 
-      <!-- ★ CHANGE YOUR NAME ★ -->
       <div class="h-hi">Hi, I'm</div>
       <div class="h-name">Nick Aeron<br>Comia</div>
-
-      <!-- ★ CHANGE YOUR ROLE ★ -->
       <div class="h-role">IT Student</div>
 
-      <!-- ★ CHANGE YOUR BIO ★ -->
       <p class="h-bio">
         IT student at Batangas State University passionate about web development
         and UI/UX design &mdash; building purposeful digital experiences one project at a time.
       </p>
 
       <div class="h-btns">
-
         <a href="#work" class="btn-p">View My Work</a>
-
         <a href="#contact" class="btn-o">Get In Touch</a>
 
-        <!--
-          CV button — click to choose View or Download.
-          ★ CHANGE "resume.pdf" in both links below to your actual filename ★
-        -->
         <div class="cv-wrap">
-
           <button class="btn-cv" id="cvBtn">
             <i class="fa-solid fa-file-lines"></i>
             CV / Resume
             <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i>
           </button>
-
           <div class="cv-dropdown" id="cvDropdown">
-
-            <!-- Opens PDF in a new browser tab -->
             <a href="resume.pdf" target="_blank" class="cv-option">
               <i class="fa-solid fa-eye"></i>
               View Resume
             </a>
-
-            <!-- Downloads PDF directly to device -->
             <a href="resume.pdf" download class="cv-option">
               <i class="fa-solid fa-download"></i>
               Download Resume
             </a>
-
           </div>
         </div>
-
       </div>
     </div>
 
     <div class="h-img">
       <div class="phone-wrap" id="phoneWrap">
         <div class="phone-flip">
-
-          <!-- FRONT: Your Photo -->
+          <!-- FRONT: Photo -->
           <div class="phone-front">
-              <img src="pfp.JPG"
-                   style="width:100%;height:100%;object-fit:cover;object-position:top;">
+            <img src="pfp.JPG" style="width:100%;height:100%;object-fit:cover;object-position:top;">
           </div>
-
-          <!-- BACK: Your Short Video -->
+          <!-- BACK: Video -->
           <div class="phone-back">
-            <video src="Vid.mp4"
-                   loop
-                   playsinline
-                   muted
-                   id="flipVideo">
-            </video>
+            <video src="Vid.mp4" loop playsinline muted id="flipVideo"></video>
           </div>
-
         </div>
       </div>
     </div>
@@ -181,9 +132,7 @@
   <div class="divider"></div>
 
 
-  <!-- ============================================
-       ABOUT
-  ============================================ -->
+  <!-- ============ ABOUT ============ -->
   <section id="about">
     <p class="sec-lbl rev">About Me</p>
     <h2 class="sec-ttl rev">
@@ -207,12 +156,8 @@
       <div class="rev">
         <p class="sk-head">Technical Skills</p>
 
-
         <div class="sk-cat">
-          <div class="sk-lbl">
-            <i class="fa-solid fa-code"></i>
-            Languages &amp; Markup
-          </div>
+          <div class="sk-lbl"><i class="fa-solid fa-code"></i> Languages &amp; Markup</div>
           <div class="sk-tags revs">
             <div class="sk-tag"><i class="fa-brands fa-html5"></i> HTML</div>
             <div class="sk-tag"><i class="fa-brands fa-css3-alt"></i> CSS</div>
@@ -223,10 +168,7 @@
 
         <!-- Design -->
         <div class="sk-cat">
-          <div class="sk-lbl">
-            <i class="fa-solid fa-pen-ruler"></i>
-            Design &amp; UX
-          </div>
+          <div class="sk-lbl"><i class="fa-solid fa-pen-ruler"></i> Design &amp; UX</div>
           <div class="sk-tags revs">
             <div class="sk-tag"><i class="fa-solid fa-palette"></i> UI/UX Design</div>
             <div class="sk-tag"><i class="fa-brands fa-figma"></i> Figma</div>
@@ -236,22 +178,15 @@
 
         <!-- Tools -->
         <div class="sk-cat">
-          <div class="sk-lbl">
-            <i class="fa-solid fa-screwdriver-wrench"></i>
-            Tools &amp; Support
-          </div>
+          <div class="sk-lbl"><i class="fa-solid fa-screwdriver-wrench"></i> Tools &amp; Support</div>
           <div class="sk-tags revs">
             <div class="sk-tag"><i class="fa-solid fa-code"></i> VS Code</div>
             <div class="sk-tag"><i class="fa-solid fa-headset"></i> Technical Support</div>
           </div>
         </div>
 
-
         <div class="sk-cat learning-cat rev">
-          <div class="sk-lbl">
-            <span class="learning-pulse"></span>
-            Currently Learning
-          </div>
+          <div class="sk-lbl"><span class="learning-pulse"></span> Currently Learning</div>
           <div class="sk-tags revs">
             <div class="sk-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
             <div class="sk-tag"><i class="fa-solid fa-chart-bar"></i> Power BI</div>
@@ -266,9 +201,7 @@
   <div class="divider"></div>
 
 
-  <!-- ============================================
-       WORK
-  ============================================ -->
+  <!-- ============ WORK ============ -->
   <section id="work">
     <p class="sec-lbl rev">Portfolio</p>
     <h2 class="sec-ttl rev">
@@ -277,8 +210,7 @@
 
     <div class="tabs rev">
       <button class="tab-btn active" data-tab="projects">Projects</button>
-      <button class="tab-btn"        data-tab="uiux">UI/UX Design</button>
-      <button class="tab-btn"        data-tab="certs">Certificates</button>
+      <button class="tab-btn" data-tab="certs">Certificates</button>
     </div>
 
 
@@ -288,47 +220,26 @@
       <div class="slider-wrap rev">
         <div class="s-track" id="sTrack">
 
-
-          <!-- ════════════════════════════════════════════
-               SLIDE 1
-               ─────────────────────────────────────────
-               Add your images/videos as .s-gallery-item
-               blocks inside .s-gallery-track.
-
-               Image:  <div class="s-gallery-item">
-                         <img src="file.jpg" alt="">
-                       </div>
-
-               Video:  <div class="s-gallery-item">
-                         <video src="file.mp4" muted loop playsinline></video>
-                       </div>
-
-               Arrows, dots, and counter appear
-               automatically when you have 2 or more items.
-          ════════════════════════════════════════════ -->
+          <!-- ════ SLIDE 1: ATLAS ════ -->
           <div class="slide">
             <div class="s-inner">
               <div class="s-gallery">
                 <div class="s-gallery-track">
-
                   <div class="s-gallery-item">
                     <img src="ATLAS_1.png" alt="ATLAS screenshot 1">
                   </div>
-
                   <div class="s-gallery-item">
                     <img src="ATLAS_2.png" alt="ATLAS screenshot 2">
-                  </div>                  
-                  
+                  </div>
                   <div class="s-gallery-item">
                     <img src="ATLAS_3.png" alt="ATLAS screenshot 3">
                   </div>
-                  
-                </div><!-- /.s-gallery-track -->
+                </div>
                 <button class="sg-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
                 <button class="sg-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
                 <div class="sg-dots"></div>
                 <div class="sg-count"></div>
-              </div><!-- /.s-gallery -->
+              </div>
 
               <div class="s-info">
                 <div class="s-info-top">
@@ -345,25 +256,23 @@
                   <span class="s-tag">Javascript</span>
                 </div>
               </div>
-            </div><!-- /.s-inner -->
-          </div><!-- /.slide -->
+            </div>
+          </div>
 
-
-          <!-- ════ SLIDE 2 ════ -->
+          <!-- ════ SLIDE 2: SARAP APP ════ -->
           <div class="slide">
             <div class="s-inner">
               <div class="s-gallery">
                 <div class="s-gallery-track">
-
                   <div class="s-gallery-item">
-                    <div class="s-ph">
-                      <i class="fa-solid fa-image"></i>
-                      <span>site2.jpg</span>
-                    </div>
+                    <img src="SARAP_1.png" alt="Sarap app screenshot 1">
                   </div>
-
-                  <!-- ★ Add more items here ★ -->
-
+                  <div class="s-gallery-item">
+                    <img src="SARAP_2.png" alt="Sarap app screenshot 2">
+                  </div>
+                  <div class="s-gallery-item">
+                    <img src="SARAP_3.png" alt="Sarap app screenshot 3">
+                  </div>
                 </div>
                 <button class="sg-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
                 <button class="sg-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
@@ -373,37 +282,31 @@
 
               <div class="s-info">
                 <div class="s-info-top">
-                  <h3>Project Title 2</h3><!-- ★ CHANGE ★ -->
+                  <h3>Sarap App</h3>
                   <a href="#" target="_blank" class="s-gh"><!-- ★ CHANGE href ★ -->
                     <i class="fa-brands fa-github"></i> GitHub
                   </a>
                 </div>
-                <p>Short description of this project.</p><!-- ★ CHANGE ★ -->
+                <p>Short description of the Sarap app.</p><!-- ★ CHANGE ★ -->
                 <div class="s-tags">
-                  <span class="s-tag">UI/UX</span><!-- ★ CHANGE TAGS ★ -->
-                  <span class="s-tag">Figma</span>
-                  <span class="s-tag">CSS</span>
+                  <span class="s-tag">Tech 1</span><!-- ★ CHANGE TAGS ★ -->
+                  <span class="s-tag">Tech 2</span>
                 </div>
               </div>
             </div>
           </div>
-
 
           <!-- ════ SLIDE 3 ════ -->
           <div class="slide">
             <div class="s-inner">
               <div class="s-gallery">
                 <div class="s-gallery-track">
-
                   <div class="s-gallery-item">
                     <div class="s-ph">
                       <i class="fa-solid fa-image"></i>
                       <span>site3.jpg</span>
                     </div>
                   </div>
-
-                  <!-- ★ Add more items here ★ -->
-
                 </div>
                 <button class="sg-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
                 <button class="sg-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
@@ -428,114 +331,15 @@
             </div>
           </div>
 
-
-          <!-- ════ TO ADD A NEW PROJECT ════
-               Copy one full .slide block above,
-               paste it here, update the .s-gallery-item
-               contents, text, tags, and GitHub link.
-          ════ -->
-
-
         </div><!-- /#sTrack -->
       </div><!-- /.slider-wrap -->
 
       <div class="s-ctrl rev">
-        <button class="s-btn" id="sPrev">
-          <i class="fa-solid fa-chevron-left"></i>
-        </button>
+        <button class="s-btn" id="sPrev"><i class="fa-solid fa-chevron-left"></i></button>
         <div class="s-dots" id="sDots"></div>
-        <button class="s-btn" id="sNext">
-          <i class="fa-solid fa-chevron-right"></i>
-        </button>
+        <button class="s-btn" id="sNext"><i class="fa-solid fa-chevron-right"></i></button>
       </div>
 
-    </div>
-
-
-    <!-- ── UI/UX DESIGN TAB ── -->
-    <div class="tab-pane" id="tab-uiux">
-      <div class="uiux-grid revs">
-
-        <!-- ════ UIUX CARD 1 ════
-          Image: replace uiux-ph with → <img src="design1.jpg" alt="">
-          Video: replace uiux-ph with →
-            <span class="vid-badge"><i class="fa-solid fa-play"></i> Video</span>
-            <video src="design1.mp4" autoplay muted loop playsinline></video>
-        -->
-        <div class="uiux-card">
-          <div class="uiux-media">
-            <div class="uiux-ph">
-              <div class="ph-icons">
-                <i class="fa-solid fa-image"></i>
-                <span class="ph-sep">or</span>
-                <i class="fa-solid fa-film"></i>
-              </div>
-              <span>design1.jpg / design1.mp4</span>
-            </div>
-          </div>
-          <div class="uiux-info">
-            <h4>Design Title 1</h4><!-- ★ CHANGE ★ -->
-            <p>Figma &middot; UI Design</p><!-- ★ CHANGE ★ -->
-          </div>
-        </div>
-
-        <!-- ════ UIUX CARD 2 ════ -->
-        <div class="uiux-card">
-          <div class="uiux-media">
-            <div class="uiux-ph">
-              <div class="ph-icons">
-                <i class="fa-solid fa-image"></i>
-                <span class="ph-sep">or</span>
-                <i class="fa-solid fa-film"></i>
-              </div>
-              <span>design2.jpg / design2.mp4</span>
-            </div>
-          </div>
-          <div class="uiux-info">
-            <h4>Design Title 2</h4><!-- ★ CHANGE ★ -->
-            <p>Figma &middot; Wireframe</p><!-- ★ CHANGE ★ -->
-          </div>
-        </div>
-
-        <!-- ════ UIUX CARD 3 ════ -->
-        <div class="uiux-card">
-          <div class="uiux-media">
-            <div class="uiux-ph">
-              <div class="ph-icons">
-                <i class="fa-solid fa-image"></i>
-                <span class="ph-sep">or</span>
-                <i class="fa-solid fa-film"></i>
-              </div>
-              <span>design3.jpg / design3.mp4</span>
-            </div>
-          </div>
-          <div class="uiux-info">
-            <h4>Design Title 3</h4><!-- ★ CHANGE ★ -->
-            <p>Figma &middot; Prototype</p><!-- ★ CHANGE ★ -->
-          </div>
-        </div>
-
-        <!-- ════ UIUX CARD 4 ════ -->
-        <div class="uiux-card">
-          <div class="uiux-media">
-            <div class="uiux-ph">
-              <div class="ph-icons">
-                <i class="fa-solid fa-image"></i>
-                <span class="ph-sep">or</span>
-                <i class="fa-solid fa-film"></i>
-              </div>
-              <span>design4.jpg / design4.mp4</span>
-            </div>
-          </div>
-          <div class="uiux-info">
-            <h4>Design Title 4</h4><!-- ★ CHANGE ★ -->
-            <p>Figma &middot; UI Design</p><!-- ★ CHANGE ★ -->
-          </div>
-        </div>
-
-        <!-- ════ COPY A CARD ABOVE TO ADD MORE ════ -->
-
-      </div>
     </div>
 
 
@@ -543,10 +347,6 @@
     <div class="tab-pane" id="tab-certs">
       <div class="cert-grid revs">
 
-        <!-- ════ CERT 1 ════
-          Replace cert-ph with: <img src="cert1.jpg" class="cert-img" alt="Cert">
-          Fill in data-title, data-issuer, data-desc
-        -->
         <div class="cert-card"
              data-title="Certificate Title 1"
              data-issuer="Issuer &middot; Month Year"
@@ -557,15 +357,12 @@
             <span>cert1.jpg</span>
           </div>
           <div class="cert-info">
-            <h4>Certificate Title 1</h4><!-- ★ CHANGE ★ -->
-            <p>Issuer &middot; Month Year</p><!-- ★ CHANGE ★ -->
-            <div class="cert-view-btn">
-              <i class="fa-solid fa-eye"></i> View Details
-            </div>
+            <h4>Certificate Title 1</h4>
+            <p>Issuer &middot; Month Year</p>
+            <div class="cert-view-btn"><i class="fa-solid fa-eye"></i> View Details</div>
           </div>
         </div>
 
-        <!-- ════ CERT 2 ════ -->
         <div class="cert-card"
              data-title="Certificate Title 2"
              data-issuer="Issuer &middot; Month Year"
@@ -576,15 +373,12 @@
             <span>cert2.jpg</span>
           </div>
           <div class="cert-info">
-            <h4>Certificate Title 2</h4><!-- ★ CHANGE ★ -->
-            <p>Issuer &middot; Month Year</p><!-- ★ CHANGE ★ -->
-            <div class="cert-view-btn">
-              <i class="fa-solid fa-eye"></i> View Details
-            </div>
+            <h4>Certificate Title 2</h4>
+            <p>Issuer &middot; Month Year</p>
+            <div class="cert-view-btn"><i class="fa-solid fa-eye"></i> View Details</div>
           </div>
         </div>
 
-        <!-- ════ CERT 3 ════ -->
         <div class="cert-card"
              data-title="Certificate Title 3"
              data-issuer="Issuer &middot; Month Year"
@@ -595,15 +389,12 @@
             <span>cert3.jpg</span>
           </div>
           <div class="cert-info">
-            <h4>Certificate Title 3</h4><!-- ★ CHANGE ★ -->
-            <p>Issuer &middot; Month Year</p><!-- ★ CHANGE ★ -->
-            <div class="cert-view-btn">
-              <i class="fa-solid fa-eye"></i> View Details
-            </div>
+            <h4>Certificate Title 3</h4>
+            <p>Issuer &middot; Month Year</p>
+            <div class="cert-view-btn"><i class="fa-solid fa-eye"></i> View Details</div>
           </div>
         </div>
 
-        <!-- ════ CERT 4 ════ -->
         <div class="cert-card"
              data-title="Certificate Title 4"
              data-issuer="Issuer &middot; Month Year"
@@ -614,15 +405,11 @@
             <span>cert4.jpg</span>
           </div>
           <div class="cert-info">
-            <h4>Certificate Title 4</h4><!-- ★ CHANGE ★ -->
-            <p>Issuer &middot; Month Year</p><!-- ★ CHANGE ★ -->
-            <div class="cert-view-btn">
-              <i class="fa-solid fa-eye"></i> View Details
-            </div>
+            <h4>Certificate Title 4</h4>
+            <p>Issuer &middot; Month Year</p>
+            <div class="cert-view-btn"><i class="fa-solid fa-eye"></i> View Details</div>
           </div>
         </div>
-
-        <!-- ════ COPY A CERT ABOVE TO ADD MORE ════ -->
 
       </div>
     </div>
@@ -630,10 +417,7 @@
   </section>
 
 
-  <!-- ============================================
-       CERTIFICATE MODAL
-       Opens when you click any cert card
-  ============================================ -->
+  <!-- ============ CERTIFICATE MODAL ============ -->
   <div id="cert-modal">
     <div class="modal-box">
       <div class="modal-img-wrap">
@@ -642,15 +426,14 @@
         </button>
         <div id="modalImgArea">
           <div class="modal-img-ph">
-            <i class="fa-solid fa-certificate"
-               style="font-size:3rem;color:var(--steel)"></i>
+            <i class="fa-solid fa-certificate" style="font-size:3rem;color:var(--steel)"></i>
           </div>
         </div>
       </div>
       <div class="modal-body">
-        <div class="modal-title"  id="modalTitle"></div>
+        <div class="modal-title" id="modalTitle"></div>
         <div class="modal-issuer" id="modalIssuer"></div>
-        <div class="modal-desc"   id="modalDesc"></div>
+        <div class="modal-desc" id="modalDesc"></div>
       </div>
     </div>
   </div>
@@ -658,9 +441,7 @@
   <div class="divider"></div>
 
 
-  <!-- ============================================
-       CONTACT
-  ============================================ -->
+  <!-- ============ CONTACT ============ -->
   <section id="contact">
     <p class="sec-lbl rev">Let's Connect</p>
     <h2 class="sec-ttl rev">
@@ -676,45 +457,35 @@
         </p>
       </div>
 
-      <!-- ★ REPLACE ALL href="#" WITH YOUR ACTUAL URLS ★ -->
-
       <a href="mailto:aeroncma@gmail.com" class="ct-item rev">
-      <!-- REPLACE href="#" with mailto:your@email.com -->
-      <div class="ct-ico em"><i class="fa-solid fa-envelope"></i></div>
-      <div><div class="ct-lbl">Email</div><div class="ct-val">aeroncma@gmail.com</div></div>
-      <!-- REPLACE "your@email.com" in both the href and the text above -->
-    </a>
+        <div class="ct-ico em"><i class="fa-solid fa-envelope"></i></div>
+        <div><div class="ct-lbl">Email</div><div class="ct-val">aeroncma@gmail.com</div></div>
+      </a>
 
-    <a href="https://www.linkedin.com/in/nick-aeron-comia-20a0133b3/" target="_blank" class="ct-item rev">
-      <div class="ct-ico li"><i class="fa-brands fa-linkedin"></i></div>
-      <div><div class="ct-lbl">LinkedIn</div><div class="ct-val">Nick Aeron Comia</div></div>
-      <!-- REPLACE "Your LinkedIn Name" -->
-    </a>
+      <a href="https://www.linkedin.com/in/nick-aeron-comia-20a0133b3/" target="_blank" class="ct-item rev">
+        <div class="ct-ico li"><i class="fa-brands fa-linkedin"></i></div>
+        <div><div class="ct-lbl">LinkedIn</div><div class="ct-val">Nick Aeron Comia</div></div>
+      </a>
 
-    <a href="https://github.com/nickcomia" target="_blank" class="ct-item rev">
-      <div class="ct-ico gh"><i class="fa-brands fa-github"></i></div>
-      <div><div class="ct-lbl">GitHub</div><div class="ct-val">@nickcomia</div></div>
-      <!-- REPLACE "@yourusername" -->
-    </a>
+      <a href="https://github.com/nickcomia" target="_blank" class="ct-item rev">
+        <div class="ct-ico gh"><i class="fa-brands fa-github"></i></div>
+        <div><div class="ct-lbl">GitHub</div><div class="ct-val">@nickcomia</div></div>
+      </a>
 
-    <a href="https://www.facebook.com/c.nickaeron" target="_blank" class="ct-item rev">
-      <div class="ct-ico fb"><i class="fa-brands fa-facebook"></i></div>
-      <div><div class="ct-lbl">Facebook</div><div class="ct-val">Nick Aeron Comia</div></div>
-      <!-- REPLACE "Your Facebook Name" -->
-    </a>
+      <a href="https://www.facebook.com/c.nickaeron" target="_blank" class="ct-item rev">
+        <div class="ct-ico fb"><i class="fa-brands fa-facebook"></i></div>
+        <div><div class="ct-lbl">Facebook</div><div class="ct-val">Nick Aeron Comia</div></div>
+      </a>
 
-    <a href="https://www.instagram.com/nx_ron/" target="_blank" class="ct-item rev">
-      <div class="ct-ico ig"><i class="fa-brands fa-instagram"></i></div>
-      <div><div class="ct-lbl">Instagram</div><div class="ct-val">@nx_ron</div></div>
-      <!-- REPLACE "@yourhandle" -->
-    </a><!-- ★ CHANGE href to mailto:your@email.com ★ -->
+      <a href="https://www.instagram.com/nx_ron/" target="_blank" class="ct-item rev">
+        <div class="ct-ico ig"><i class="fa-brands fa-instagram"></i></div>
+        <div><div class="ct-lbl">Instagram</div><div class="ct-val">@nx_ron</div></div>
+      </a>
     </div>
   </section>
 
 
-  <!-- ============================================
-       FOOTER
-  ============================================ -->
+  <!-- ============ FOOTER ============ -->
   <footer>
     <nav class="f-nav">
       <a href="#home"    class="f-link active" data-s="home">Home</a>
@@ -722,15 +493,11 @@
       <a href="#work"    class="f-link"        data-s="work">Work</a>
       <a href="#contact" class="f-link"        data-s="contact">Contact</a>
     </nav>
-    <!-- ★ CHANGE "Your Name" ★ -->
     <p class="f-copy">
       Designed &amp; Built by <span>Nick Aeron Comia</span> &middot; <span>2026</span>
     </p>
   </footer>
 
-  <!-- ============================================
-       SCRIPT
-  ============================================ -->
   <script src="script.js"></script>
 
 </body>

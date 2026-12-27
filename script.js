@@ -1,10 +1,6 @@
 (function () {
 
-
-  /* ── CV DROPDOWN ────────────────────────────
-     Click "CV / Resume" to show View or Download.
-     Click anywhere outside to close it.
-  ─────────────────────────────────────────── */
+  /* ── CV DROPDOWN ── */
 
   var cvBtn      = document.getElementById('cvBtn');
   var cvDropdown = document.getElementById('cvDropdown');
@@ -23,9 +19,7 @@
   });
 
 
-  /* ── FLIP CARD ──────────────────────────────
-     Tap or click the photo card to flip to video.
-  ─────────────────────────────────────────── */
+  /* ── FLIP CARD ── */
 
   var wrap = document.getElementById('phoneWrap');
   var vid  = document.getElementById('flipVideo');
@@ -43,26 +37,20 @@
   }
 
 
-  /* ── CUSTOM CURSOR ───────────────────────── */
+  /* ── CUSTOM CURSOR (no delay) ── */
 
   var co = document.getElementById('cur-o');
   var ci = document.getElementById('cur-i');
-  var mx = 0, my = 0, ox = 0, oy = 0;
+
+  /* center both shapes on the pointer */
+  co.style.transform = ci.style.transform = 'translate(-50%, -50%)';
 
   document.addEventListener('mousemove', function (e) {
-    mx = e.clientX;
-    my = e.clientY;
-    ci.style.left = mx + 'px';
-    ci.style.top  = my + 'px';
+    var x = e.clientX + 'px';
+    var y = e.clientY + 'px';
+    ci.style.left = co.style.left = x;
+    ci.style.top  = co.style.top  = y;
   });
-
-  (function loop() {
-    ox += (mx - ox) * 0.15;
-    oy += (my - oy) * 0.15;
-    co.style.left = ox + 'px';
-    co.style.top  = oy + 'px';
-    requestAnimationFrame(loop);
-  })();
 
   document.querySelectorAll(
     'a, button, .sk-tag, .cert-card, .uiux-card, .tab-btn, .s-btn, .cert-view-btn, .phone-wrap'
@@ -80,7 +68,7 @@
   });
 
 
-  /* ── BACK TO TOP ─────────────────────────── */
+  /* ── BACK TO TOP ── */
 
   var bt = document.getElementById('back-top');
 
@@ -93,7 +81,7 @@
   });
 
 
-  /* ── THEME TOGGLE ────────────────────────── */
+  /* ── THEME TOGGLE ── */
 
   var togBtn = document.getElementById('togBtn');
   var togIco = document.getElementById('togIco');
@@ -106,7 +94,7 @@
   });
 
 
-  /* ── ACTIVE NAV HIGHLIGHT ON SCROLL ─────── */
+  /* ── ACTIVE NAV HIGHLIGHT ON SCROLL ── */
 
   var sections = document.querySelectorAll('section[id]');
   var topLinks = document.querySelectorAll('.tnav a');
@@ -135,7 +123,7 @@
   });
 
 
-  /* ── SCROLL REVEAL ───────────────────────── */
+  /* ── SCROLL REVEAL ── */
 
   var ro = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
@@ -148,7 +136,7 @@
   });
 
 
-  /* ── WORK TABS ───────────────────────────── */
+  /* ── WORK TABS ── */
 
   document.querySelectorAll('.tab-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
@@ -160,16 +148,7 @@
   });
 
 
-  /* ════════════════════════════════════════════
-     PER-SLIDE MEDIA GALLERY
-     ─────────────────────────────────────────
-     Each project card has its own mini gallery.
-     • 1 attachment  → controls hidden, item shown
-     • 2+ attachments → left/right arrows + dots
-       + "1 / N" counter appear automatically
-     Swipe support — stopPropagation prevents the
-     outer project slider from also reacting.
-  ════════════════════════════════════════════ */
+  /* ── PER-SLIDE MEDIA GALLERY ── */
 
   document.querySelectorAll('.s-gallery').forEach(function (gallery) {
 
@@ -184,7 +163,7 @@
 
     if (total === 0) return;
 
-    /* Single attachment — show it, hide controls */
+    /* Single attachment: show it, hide controls */
     if (total === 1) {
       items[0].classList.add('active');
       if (prevBtn)  prevBtn.style.display  = 'none';
@@ -194,7 +173,6 @@
       return;
     }
 
-    /* Build dot indicators */
     if (dotsWrap) {
       items.forEach(function (_, i) {
         var d = document.createElement('div');
@@ -207,7 +185,6 @@
       });
     }
 
-    /* Navigate to media frame n */
     function goMedia(n) {
       mediaCur = ((n % total) + total) % total;
 
@@ -231,7 +208,6 @@
       }
     }
 
-    /* Arrow buttons */
     if (prevBtn) {
       prevBtn.addEventListener('click', function (e) {
         e.stopPropagation();
@@ -246,7 +222,6 @@
       });
     }
 
-    /* Swipe — stop outer slider from also reacting */
     var gTouchX = 0;
 
     gallery.addEventListener('touchstart', function (e) {
@@ -261,18 +236,16 @@
       }
     });
 
-    goMedia(0); /* initialise */
+    goMedia(0);
   });
 
 
-  /* ════════════════════════════════════════════
-     PROJECT SLIDER  (outer — navigates cards)
-  ════════════════════════════════════════════ */
+  /* ── PROJECT SLIDER (outer) ── */
 
   var track  = document.getElementById('sTrack');
   var slides = track ? Array.from(track.children) : [];
   var dotsEl = document.getElementById('sDots');
-  var sCur   = 0;  /* renamed from cur to avoid any confusion */
+  var sCur   = 0;
   var timer;
 
   function buildDots() {
@@ -329,7 +302,7 @@
   }
 
 
-  /* ── CERTIFICATE MODAL ───────────────────── */
+  /* ── CERTIFICATE MODAL ── */
 
   var modal    = document.getElementById('cert-modal');
   var mTitle   = document.getElementById('modalTitle');
@@ -377,6 +350,5 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closeModal();
   });
-
 
 })();
